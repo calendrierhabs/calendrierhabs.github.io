@@ -1,8 +1,9 @@
 {
   "v": 1,
   "note": "Devices signed up for game reminders. The list is encrypted; see scripts/send-reminders.mjs.",
-  "devices": "7rnX0QEFnBm7e-Bf.5WzW-cbL94BFa_twgNe20vSEOzruT8GQEUKk9GyYJZmE_dZlUA",
+  "devices": "qHKP6uvGMP1Ll-nY.hrQc9T83Bqj2gdrymEFZVORNOHjJGe26e0w3N4Q4L5zsIDDX-w",
   "sent": {
-    "2026020486": "2026-12-08T23:00:19.582Z"
+    "2026020486": "2026-12-08T23:00:19.582Z",
+    "2026020500": "2026-12-10T23:02:36.386Z"
   }
 }
